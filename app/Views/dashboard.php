@@ -175,7 +175,7 @@ $recentRecords = $recentRecords ?? [];
                 </li>
                 <li>
                     <span class="quick-list-label">Developers</span>
-                    <span class="quick-list-value">Carla <em>Gahol</em><br>Deivid <em>Yap</em></span>
+                    <span class="quick-list-value"><br>Deivid <em>Yap</em></span>
                 </li>
                 <li>
                     <span class="quick-list-label">Latest category</span>

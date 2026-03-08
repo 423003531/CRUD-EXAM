@@ -1,6 +1,6 @@
 <?php
 $projectName = 'CI4 CRUD EXAM';
-$developers = 'Carla Gahol & Deivid Yap';
+$developers = 'Deivid Yap';
 $isLoggedIn = (bool) session('isLoggedIn');
 $currentPath = trim((string) uri_string(), '/');
 $pageTitleSection = trim((string) $this->renderSection('title'));
@@ -144,7 +144,7 @@ $scripts = $this->renderSection('scripts');
                 <p class="mb-0 footer-note small">Minimal record management built on CodeIgniter 4.</p>
             </div>
             <div class="text-md-end">
-                <p class="mb-1 small footer-note">Developed by Carla <em>Gahol</em> &amp; Deivid <em>Yap</em></p>
+                <p class="mb-1 small footer-note">Developed by Deivid <em>Yap</em></p>
                 <p class="mb-0 small footer-note">&copy; <?= date('Y') ?> CI4 CRUD <em>EXAM</em></p>
             </div>
         </div>

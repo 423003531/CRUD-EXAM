@@ -21,7 +21,7 @@
                     </div>
                     <div class="auth-meta-card">
                         <p class="mb-1 fw-semibold">Developed by</p>
-                        <p class="auth-meta mb-0">Carla <em>Gahol</em> and Deivid <em>Yap</em></p>
+                        <p class="auth-meta mb-0"> Deivid <em>Yap</em></p>
                     </div>
                     <div class="auth-meta-card">
                         <p class="mb-1 fw-semibold">Purpose</p>
