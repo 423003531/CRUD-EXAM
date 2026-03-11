@@ -10,7 +10,10 @@ class UserModel extends Model
     protected $table         = 'users';
     protected $primaryKey    = 'id';
     protected $returnType    = 'array';
-    protected $allowedFields = ['name', 'email', 'password'];
+    protected $allowedFields = [
+        'name', 'email', 'password',
+        'student_id', 'course', 'year_level', 'section', 'phone', 'address', 'profile_image'
+    ];
     protected $useTimestamps = false;
     protected $beforeInsert  = ['hashPassword'];
     protected $beforeUpdate  = ['hashPassword'];
@@ -89,6 +92,11 @@ class UserModel extends Model
             'email'      => $user['email'],
             'isLoggedIn' => true,
         ];
+    }
+
+    public function updateProfile(int $userId, array $data): bool
+    {
+        return $this->update($userId, $data);
     }
 
     public function registrationData(array $input): array

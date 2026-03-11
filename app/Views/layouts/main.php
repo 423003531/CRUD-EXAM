@@ -60,6 +60,9 @@ $scripts = $this->renderSection('scripts');
                         <li class="nav-item">
                             <a class="nav-link app-nav-link <?= str_starts_with($currentPath, 'records') ? 'active' : '' ?>" href="<?= base_url('records') ?>">Records</a>
                         </li>
+                        <li class="nav-item">
+                            <a class="nav-link app-nav-link <?= str_starts_with($currentPath, 'profile') ? 'active' : '' ?>" href="<?= base_url('profile') ?>">My Profile</a>
+                        </li>
                     <?php else: ?>
                         <li class="nav-item">
                             <a class="nav-link app-nav-link <?= $currentPath === 'login' ? 'active' : '' ?>" href="<?= base_url('login') ?>">Login</a>

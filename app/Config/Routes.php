@@ -24,4 +24,9 @@ $routes->get('dashboard', 'Home::index', ['filter' => 'auth']);
 // Records CRUD Routes (Protected)
 $routes->group('', ['filter' => 'auth'], static function ($routes) {
     $routes->resource('records', ['controller' => 'Records']);
+
+    // Profile Routes (Protected)
+    $routes->get('/profile', 'ProfileController::show');
+    $routes->get('/profile/edit', 'ProfileController::edit');
+    $routes->post('/profile/update', 'ProfileController::update');
 });
